@@ -14,7 +14,7 @@
     "gbk",
     "shift-jis"
   ],
-  "latest": "v0.2.1",
+  "latest": "v0.2.2",
   "versions": {
     "v0.1.0": {
       "url": "https://github.com/conkiubebong/tigr-charset/releases/download/v0.1.0/tigr-charset-v0.1.0.zip",
@@ -32,6 +32,12 @@
       "url": "https://github.com/conkiubebong/tigr_charset/releases/download/v0.2.1/tigr_charset-v0.2.1.zip",
       "sha256": "eb2449e7e6aa4ef8ca42d46b48031d1cf494a1bb9c9a80c6f93b72441335c8f2",
       "date": "2026-12-15",
+      "dependencies": {}
+    },
+    "v0.2.2": {
+      "url": "https://github.com/conkiubebong/tigr_charset/releases/download/v0.2.2/tigr_charset-v0.2.2.zip",
+      "sha256": "86b286ef1cf96c9cbdb9f02c5dbb58ad1bfae5d3826def8caf2f6bb0336f0f3b",
+      "date": "2026-12-24",
       "dependencies": {}
     }
   },
